@@ -9,8 +9,8 @@
 ## Português
 
 O CataMedia C# 3.x é um aplicativo para Windows x64, com interface em português e inglês,
-que usa yt-dlp para obter mídia autorizada. A versão estável **3.0.0** oferece instalador
-e ZIP portátil na [release oficial](https://github.com/Wisleyv/media_download/releases/tag/v3.0.0).
+que usa yt-dlp para obter mídia autorizada. A versão estável **3.0.1** oferece instalador
+e ZIP portátil na [release oficial](https://github.com/Wisleyv/media_download/releases/tag/v3.0.1).
 A versão PowerShell 2.x permanece disponível nas releases anteriores.
 
 - Vídeo MP4 com resolução máxima de 720p ou 1080p.
@@ -43,8 +43,8 @@ Não há logs automáticos na pasta dos downloads. Preferências são salvas som
 ## English
 
 CataMedia C# 3.x is a Windows x64 application with Portuguese and English interfaces,
-using yt-dlp to obtain authorized media. Stable **3.0.0** provides an installer and a
-portable ZIP in the [official release](https://github.com/Wisleyv/media_download/releases/tag/v3.0.0).
+using yt-dlp to obtain authorized media. Stable **3.0.1** provides an installer and a
+portable ZIP in the [official release](https://github.com/Wisleyv/media_download/releases/tag/v3.0.1).
 PowerShell 2.x remains available in earlier releases.
 
 - MP4 video with a maximum resolution of 720p or 1080p.

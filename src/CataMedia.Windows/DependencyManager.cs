@@ -78,7 +78,8 @@ public sealed class DependencyManager
     public async Task<DependencyRelease> CheckAsync(DependencyKind kind, bool force, CancellationToken cancellationToken)
     {
         using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
-        timeout.CancelAfter(TimeSpan.FromSeconds(12));
+        // Manual checks may need multiple DNS lookups and redirects for the checksum.
+        timeout.CancelAfter(TimeSpan.FromSeconds(force ? 90 : 12));
         var token = timeout.Token;
         var cachePath = Path.Combine(ComponentRoot(kind), "release-cache.json");
         Cache? cache = null;

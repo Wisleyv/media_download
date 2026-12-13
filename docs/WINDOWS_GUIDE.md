@@ -3,12 +3,12 @@
 Desenvolvimento / Developer: Wisley Vilela (WisleyVilela). Licença / License: MIT.
 [Releases oficiais / Official releases](https://github.com/Wisleyv/media_download/releases) · [Suporte / Support](https://github.com/Wisleyv/media_download/issues)
 
-Este manual é da versão estável **C# 3.0.0**. A versão
+Este manual é da versão estável **C# 3.0.1**. A versão
 PowerShell 2.x permanece nas releases anteriores. As capturas mostram uma compilação de
 desenvolvimento, caminhos de exemplo e, na barra de progresso, valores simulados.
 O guia local `GUIDE.txt` contém as instruções textuais; as imagens estão no manual online.
 
-This manual covers stable **C# 3.0.0**. PowerShell 2.x
+This manual covers stable **C# 3.0.1**. PowerShell 2.x
 remains available in earlier releases. Screenshots show a development build, example paths
 and simulated progress values. The offline `GUIDE.txt` contains text instructions;
 images are available in the online manual.
@@ -17,7 +17,7 @@ images are available in the online manual.
 
 ### 1. Escolher e abrir o pacote
 
-Na página oficial, escolha a release estável **C# Windows 3.0.0**.
+Na página oficial, escolha a release estável **C# Windows 3.0.1**.
 Baixe o instalador **ou** o ZIP portátil e o arquivo `SHA256SUMS.txt` da mesma release.
 
 | Opção | Arquivo | Como usar |
@@ -153,7 +153,7 @@ mantidos explícitos na entrega estável; consulte o [registro da etapa 6](WINDO
 
 ### 1. Choose and open a package
 
-On the official releases page, choose stable **C# Windows 3.0.0**.
+On the official releases page, choose stable **C# Windows 3.0.1**.
 Download either the installer or portable ZIP, plus `SHA256SUMS.txt` from the same release.
 
 | Option | File | How to use |

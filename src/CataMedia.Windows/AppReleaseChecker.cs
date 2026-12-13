@@ -18,7 +18,7 @@ public sealed class AppReleaseChecker(HttpClient client, string installedVersion
         cancellationToken.ThrowIfCancellationRequested();
         if (!force && cached is not null && checkedAt <= DateTimeOffset.UtcNow && DateTimeOffset.UtcNow - checkedAt < TimeSpan.FromHours(6)) return cached;
         using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
-        timeout.CancelAfter(TimeSpan.FromSeconds(12));
+        timeout.CancelAfter(TimeSpan.FromSeconds(force ? 90 : 12));
         AppRelease? latest = null;
         Version? latestNumber = null;
         for (var page = 1; page <= 3; page++)
